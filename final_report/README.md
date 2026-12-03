@@ -7,7 +7,7 @@
 | 1 | Regression Results & Interpretation | 01_regression_results.md |
 | 2 | Regression Diagnostics | 02_model_diagnostics.md |
 | 3 | Model Validation & Limitations | 03_validation_limitations.md |
-| 4 | Final Report & Recommendations | 04_recommendations.ipynb |
+| 4 | Final Report & Recommendations | 04_recommendations.md |
 
 ## Collaboration Guidelines
 

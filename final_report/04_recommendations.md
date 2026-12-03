@@ -1,16 +1,1 @@
-{
- "cells": [],
- "metadata": {
-  "kernelspec": {
-   "display_name": ".venv (3.12.14)",
-   "language": "python",
-   "name": "python3"
-  },
-  "language_info": {
-   "name": "python",
-   "version": "3.12.14"
-  }
- },
- "nbformat": 4,
- "nbformat_minor": 5
-}
+# Final Report & Recommendations
