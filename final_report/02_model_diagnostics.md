@@ -32,6 +32,29 @@ The Breusch-Pagan test provides additional evidence of heteroskedasticity in bot
 
 HC3 heteroskedasticity-robust standard errors were used for regression inference to address nonconstant error variance. This adjustment affects standard errors, confidence intervals, and significance tests without changing the estimated regression coefficients or fitted values.
 
+### Comparison of Conventional OLS and HC3 Standard Errors
+
+The following comparison illustrates how HC3 robust standard errors affect statistical inference in Model 2.
+
+| Predictor | OLS SE | HC3 SE | Percentage Increase |
+|---|---:|---:|---:|
+| Precipitation | 6.383 | 9.223 | 44.5% |
+| Visibility | 0.062 | 0.080 | 29.0% |
+| Hawaiian Airlines (HA) | 2.405 | 4.691 | 95.1% |
+| Carrier YV | 1.813 | 2.290 | 26.3% |
+
+Percentage increases are calculated using the displayed standard errors.
+
+The HC3 standard error for precipitation increased by approximately 44.5%, while the standard error for Hawaiian Airlines nearly doubled.
+
+The Hawaiian Airlines coefficient was not statistically significant under HC3 inference (p = 0.315). All six weather predictors remained statistically significant (p < 0.001).
+
+HC3 adjusts standard errors, test statistics, confidence intervals, and p-values without changing regression coefficients, fitted values, or R-squared.
+
+However, HC3 does not address residual dependence, omitted-variable bias, or model misspecification.
+
+For detailed coefficient estimates and confidence intervals, see the regression analysis notebooks and Section 1 of the final report materials.
+
 ## 2.3 Normality of Residuals
 
 The normal Q-Q plots show substantial departures from the theoretical normal distribution, particularly in the upper tail. Both models exhibit strongly right-skewed residual distributions, reflecting the presence of unusually large positive prediction errors.
