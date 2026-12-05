@@ -40,14 +40,12 @@ The following comparison illustrates how HC3 robust standard errors affect stati
 |---|---:|---:|---:|
 | Precipitation | 6.383 | 9.223 | 44.5% |
 | Visibility | 0.062 | 0.080 | 29.0% |
-| Hawaiian Airlines (HA) | 2.405 | 4.691 | 95.1% |
-| Carrier YV | 1.813 | 2.290 | 26.3% |
 
 Percentage increases are calculated using the displayed standard errors.
 
-The HC3 standard error for precipitation increased by approximately 44.5%, while the standard error for Hawaiian Airlines nearly doubled.
+The HC3 standard error for precipitation increased by approximately 44.5%.
 
-The Hawaiian Airlines coefficient was not statistically significant under HC3 inference (p = 0.315). All six weather predictors remained statistically significant (p < 0.001).
+All six weather predictors remained statistically significant (p < 0.001).
 
 HC3 adjusts standard errors, test statistics, confidence intervals, and p-values without changing regression coefficients, fitted values, or R-squared.
 

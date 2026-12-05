@@ -230,7 +230,7 @@ The analysis included all 327,346 cleaned flight observations.
 | Assumption | Assessment |
 |---|---|
 | Independence | Potential dependence among flights sharing dates, airports, or weather conditions |
-| Normality | D'Agostino's normality test indicated departures from normality |
+| Normality | D'Agostino's test on a reproducible sample of 5,000 seasonal residuals indicated departures from normality |
 | Equal variances | Levene's test indicated unequal seasonal variances |
 
 Levene's test produced a statistic of 1,269.42 (p < 0.001), indicating that the equal-variance assumption was not supported. Therefore, Welch's ANOVA was selected instead of the conventional one-way ANOVA.
@@ -413,20 +413,16 @@ HC3 robust standard errors were therefore used to adjust statistical inference f
 
 #### Comparison of Conventional and HC3 Standard Errors
 
-The comparison between conventional OLS and HC3 standard errors illustrates the practical importance of accounting for heteroskedasticity.
+The comparison between conventional OLS and HC3 standard errors in Model 2 illustrates the practical importance of accounting for heteroskedasticity.
 
 | Predictor | Conventional OLS SE | HC3 SE | Percentage Increase |
 |---|---:|---:|---:|
 | Precipitation | 6.383 | 9.223 | 44.5% |
 | Visibility | 0.062 | 0.080 | 29.0% |
-| Hawaiian Airlines (HA) | 2.405 | 4.691 | 95.1% |
-| Carrier YV | 1.813 | 2.290 | 26.3% |
 
 Percentage increases are calculated using the displayed standard errors.
 
 For precipitation, the HC3 standard error increased by approximately 44.5%, demonstrating that conventional OLS inference may understate uncertainty for some predictors.
-
-Similarly, the standard error for Hawaiian Airlines nearly doubled after applying HC3. Its adjusted coefficient was not statistically significant under HC3 inference (p = 0.315).
 
 All six weather predictors remained statistically significant under HC3 inference (p < 0.001).
 
@@ -752,9 +748,9 @@ Multiple linear regression provided additional insights into the associations be
 
 Adding weather variables increased in-sample R-squared from 0.0540 to 0.0797. Several weather characteristics, including precipitation, wind speed, humidity, and visibility, were statistically associated with arrival delays after controlling for other included predictors.
 
-Regression diagnostics identified heteroskedasticity, substantial departures from residual normality, potentially influential observations, and possible dependence between flights.
+Regression diagnostics identified heteroskedasticity, substantial departures from residual normality, and potentially influential observations. Dependence between flights remains a potential limitation.
 
-HC3 robust standard errors were used to address heteroskedasticity, while sensitivity analyses demonstrated that extreme delays affected coefficient magnitudes and residual variability.
+HC3 robust standard errors were used to account for heteroskedasticity in statistical inference, while sensitivity analyses demonstrated that extreme delays affected coefficient magnitudes and residual variability.
 
 Out-of-sample validation showed that the weather-inclusive model outperformed both the flight-only model and the mean-prediction baseline. Nevertheless, its test R-squared of 0.0916 and RMSE of 42.12 minutes demonstrated substantial remaining prediction uncertainty.
 
@@ -771,8 +767,6 @@ Future research incorporating more recent data, additional operational variables
 ## References
 
 Wickham, H. (n.d.). *nycflights13: Flights that departed NYC in 2013*. https://nycflights13.tidyverse.org/
-
-Bureau of Transportation Statistics. (n.d.). *Airline on-time performance data*. U.S. Department of Transportation. https://www.transtats.bts.gov/
 
 SciPy Developers. (n.d.). *SciPy statistical functions documentation*. https://docs.scipy.org/doc/scipy/reference/stats.html
 
